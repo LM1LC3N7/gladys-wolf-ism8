@@ -68,3 +68,5 @@ description ("Schnittstellenbeschreibung"), which both projects follow.
 The channel between the two containers (`src/channel.js`) and the state
 publisher (`src/publisher.js`) come from LM1LC3N7/gladys-nasweb and
 LM1LC3N7/gladys-stiebel-eltron (same author, Apache-2.0).
+
+Wolf and its logo are trademarks of WOLF GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by WOLF GmbH.

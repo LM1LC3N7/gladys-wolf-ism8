@@ -192,3 +192,5 @@ Protocole et table des valeurs portés de
 [wolf_ism8](https://github.com/marcschmiedchen/wolf_ism8) et
 [home-assistant-wolf_ism8](https://github.com/marcschmiedchen/home-assistant-wolf_ism8)
 de Marc Schmiedchen (licence MIT), voir `THIRD_PARTY_NOTICES.md`.
+
+Wolf et son logo sont des marques de WOLF GmbH. Cette intégration est non officielle, sans lien avec WOLF GmbH ni approuvée par WOLF GmbH.

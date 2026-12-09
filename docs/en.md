@@ -187,3 +187,5 @@ Protocol and table of values ported from
 [wolf_ism8](https://github.com/marcschmiedchen/wolf_ism8) and
 [home-assistant-wolf_ism8](https://github.com/marcschmiedchen/home-assistant-wolf_ism8)
 by Marc Schmiedchen (MIT license), see `THIRD_PARTY_NOTICES.md`.
+
+Wolf and its logo are trademarks of WOLF GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by WOLF GmbH.

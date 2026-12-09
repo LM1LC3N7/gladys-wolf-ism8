@@ -58,6 +58,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official logo taken from the header of https://www.wolf.eu (inline SVG, white and red on a dark card); /de-de/impressum only says the marks are protected for WOLF GmbH (no ban), /agb has no logo rule; holder WOLF GmbH read in the impressum. Trademark notice added.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and both `docker_image` tags (`ghcr.io/lm1lc3n7/gladys-wolf-ism8:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks they agree.

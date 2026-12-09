@@ -42,3 +42,5 @@ and [TODO.md](TODO.md) for the status and the decisions.
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported parts under MIT, see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Wolf and its logo are trademarks of WOLF GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by WOLF GmbH.
